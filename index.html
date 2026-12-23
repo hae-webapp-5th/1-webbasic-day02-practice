@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>아서 프로필 | 보더콜리</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>안녕! 나는 아서야</h1>
+        <p>2022년 4월 26일에 태어난 <strong>4살 보더콜리</strong>.</p>
+        <p>성격은 한마디로 <em>도파민 중독자</em>.</p>
+    </header>
+
+    <main>
+        <figure>
+            <img src="images/arthur.jpg" alt="주황색 모자를 쓰고 활짝 웃는 보더콜리 아서" width="300">
+            <figcaption>모자 쓰고 신난 아서</figcaption>
+        </figure>
+
+        <hr>
+
+        <section>
+            <h2>기본 정보</h2>
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th colspan="2">아서 프로필</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>이름</td>
+                        <td>아서</td>
+                    </tr>
+                    <tr>
+                        <td>견종</td>
+                        <td>보더콜리</td>
+                    </tr>
+                    <tr>
+                        <td>생일</td>
+                        <td>2022년 4월 26일</td>
+                    </tr>
+                    <tr>
+                        <td rowspan="2">간식</td>
+                        <td>말린 메추리</td>
+                    </tr>
+                    <tr>
+                        <td>바나나</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section>
+            <h2>좋아하는 것</h2>
+            <ul>
+                <li>공놀이</li>
+                <li>아침 산책</li>
+                <li>주인 퇴근 마중</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>최애 간식 순위</h2>
+            <ol>
+                <li class="best">말린 메추리</li>
+                <li>바나나</li>
+                <li>치즈</li>
+            </ol>
+        </section>
+
+        <section>
+            <h2>특기</h2>
+            <p><mark>원반 잡기</mark>. 던지면 무조건 물고 온다.</p>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>더 보기</h2>
+            <ul>
+                <li><a href="https://www.instagram.com">아서 인스타그램</a></li>
+                <li><a href="https://ko.wikipedia.org/wiki/보더_콜리">보더콜리는 어떤 견종?</a></li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>아서에게 한마디</h2>
+            <form>
+                <p>
+                    <label for="username">이름:</label>
+                    <input type="text" id="username" name="username" placeholder="이름을 입력하세요">
+                </p>
+                <p>
+                    주고 싶은 간식:
+                    <label><input type="radio" name="snack" value="quail"> 말린 메추리</label>
+                    <label><input type="radio" name="snack" value="banana"> 바나나</label>
+                    <label><input type="radio" name="snack" value="cheese"> 치즈</label>
+                </p>
+                <p>
+                    <label for="message">한마디:</label><br>
+                    <textarea id="message" name="message" rows="4" cols="40" placeholder="아서에게 하고 싶은 말"></textarea>
+                </p>
+                <button type="submit">보내기</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p><small>만든 사람: 조기환</small></p>
+    </footer>
+</body>
+</html>
